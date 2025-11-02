@@ -1,0 +1,21 @@
+# Logs e Resultados Temporários
+*.log
+*.txt
+*.out
+ftp_results.txt
+
+# Arquivos de VM
+*.vdi
+*.vmdk
+*.ova
+
+# Arquivos de Configuração Pessoal
+.env
+.vscode/
+
+# Binários e Executáveis
+*.exe
+*.bin
+
+# Wordlists muito grandes (se houver)
+# large_wordlist.txt
